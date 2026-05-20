@@ -1,0 +1,26 @@
+{
+    "folders": [
+        {
+            "name": "Nami — The Coffee Club",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "**/.DS_Store": true,
+            "**/Thumbs.db": true
+        },
+        "search.exclude": {
+            "**/node_modules": true
+        }
+    },
+    "extensions": {
+        "recommendations": [
+            "ritwickdey.liveserver",
+            "ecmel.vscode-html-css",
+            "formulahendry.auto-rename-tag",
+            "naumovs.color-highlight",
+            "esbenp.prettier-vscode"
+        ]
+    }
+}

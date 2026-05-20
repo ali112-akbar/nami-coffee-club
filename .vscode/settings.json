@@ -1,0 +1,36 @@
+{
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.formatOnSave": true,
+    "editor.wordWrap": "on",
+    "editor.linkedEditing": true,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "files.eol": "\n",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.associations": {
+        "*.html": "html",
+        "*.css": "css",
+        "*.js": "javascript"
+    },
+    "emmet.includeLanguages": {
+        "html": "html"
+    },
+    "emmet.triggerExpansionOnTab": true,
+    "html.format.indentInnerHtml": true,
+    "html.format.wrapLineLength": 0,
+    "css.lint.unknownAtRules": "ignore",
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "liveServer.settings.donotVerifyTags": true,
+    "liveServer.settings.AdvanceCustomBrowserCmdLine": "",
+    "workbench.colorCustomizations": {
+        "activityBar.activeBorder": "#7c4dff",
+        "statusBar.background": "#0a0a0c",
+        "statusBar.foreground": "#ffffff",
+        "titleBar.activeBackground": "#0a0a0c",
+        "titleBar.activeForeground": "#ffffff"
+    }
+}

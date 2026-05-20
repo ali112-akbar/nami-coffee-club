@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+.vscode/*.log
+*.swp
+*.swo
+
+# Build artifacts
+node_modules/
+dist/
+build/
+.cache/
+
+# Env
+.env
+.env.local

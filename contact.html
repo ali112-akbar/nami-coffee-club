@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit, call, or message Nami — The Coffee Club in Cascina, Tuscany. We'd love to hear from you.">
+    <meta name="theme-color" content="#0a0a0c">
+    <title>Contact — Nami, The Coffee Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-mark">N</span>
+                <span class="logo-text">nami<small>the coffee club</small></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="https://www.instagram.com/nami_thecoffeclub/" target="_blank" rel="noopener" class="nav-cta">Follow</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <p class="section-label center">say ciao</p>
+            <h1 class="page-title">Let's <em>connect.</em></h1>
+            <p class="page-subtitle">Drop by, drop a line, or slide into our DMs.</p>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card reveal">
+                    <div class="contact-icon">📍</div>
+                    <h3>Visit Us</h3>
+                    <p>Cascina (PI)<br>Toscana, Italia</p>
+                </div>
+                <div class="contact-info-card reveal" data-delay="1">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Open Hours</h3>
+                    <p>Lun – Ven: 7:00 – 22:00<br>Sab – Dom: 8:00 – 23:00</p>
+                </div>
+                <div class="contact-info-card reveal" data-delay="2">
+                    <div class="contact-icon">✉</div>
+                    <h3>Email</h3>
+                    <p>ciao@namicoffeeclub.it<br>eventi@namicoffeeclub.it</p>
+                </div>
+                <div class="contact-info-card reveal" data-delay="3">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>+39 050 123 4567<br>WhatsApp available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Main -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrapper reveal from-left">
+                    <p class="section-label">drop us a line</p>
+                    <h2 class="section-title">Send a <em>message.</em></h2>
+                    <p>Whether you've got a question, want to book a private event, or just feel like saying hi — we'd love to hear from you. We reply within 24 hours.</p>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="you@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="events">Private Events</option>
+                                <option value="catering">Catering</option>
+                                <option value="careers">Careers</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <span class="arrow">→</span>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            ✓ Thanks for reaching out! We'll get back to you within 24 hours.
+                        </div>
+                    </form>
+                </div>
+
+                <div class="contact-side reveal from-right">
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <div class="map-pin">📍</div>
+                            <h4>Find us here</h4>
+                            <p>Cascina (PI)<br>Toscana, Italia</p>
+                            <a href="https://maps.app.goo.gl/XPYyCR8C9jBQUZ8TA" target="_blank" rel="noopener" class="link-arrow">
+                                <span>Open in Maps</span>
+                                <span>↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="social-card">
+                        <h4>Follow the journey</h4>
+                        <p>For daily specials, behind-the-scenes, and very good latte art.</p>
+                        <a href="https://www.instagram.com/nami_thecoffeclub/" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                            <span>@nami_thecoffeclub</span>
+                            <span class="arrow">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header center reveal">
+                <p class="section-label center">good to know</p>
+                <h2 class="section-title">Frequently <em>asked.</em></h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item reveal">
+                    <summary>Do you take reservations?</summary>
+                    <p>Walk-ins are always welcome. For groups of 6+ or private events, please email us at eventi@namicoffeeclub.it.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Is there wifi?</summary>
+                    <p>Yes — fast, free, and unlimited. We love our work-from-cafe friends.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Do you offer plant-based milks?</summary>
+                    <p>Always. Oat, almond, and soy are available on every drink at no extra charge.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Can I buy your beans to brew at home?</summary>
+                    <p>Yes! We sell whole-bean and ground coffee at the counter. Ask your barista about this week's roast.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Do you cater?</summary>
+                    <p>We do — coffee carts, breakfast spreads, and pastry boxes for offices and events. Email eventi@namicoffeeclub.it for details.</p>
+                </details>
+                <details class="faq-item reveal">
+                    <summary>Are you hiring?</summary>
+                    <p>We're always looking for kind, curious people who love coffee. Send your story to lavoro@namicoffeeclub.it.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>nami</h3>
+                    <p>The Coffee Club</p>
+                    <p class="footer-tagline">Brewed with intention, served with care. Made in Tuscany.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Visit</h4>
+                    <ul>
+                        <li>Open Daily</li>
+                        <li>7:00 — 22:00</li>
+                        <li>Cascina (PI), Italia</li>
+                        <li>ciao@namicoffeeclub.it</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Follow</h4>
+                    <ul>
+                        <li><a href="https://www.instagram.com/nami_thecoffeclub/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">Spotify</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nami — The Coffee Club. Tutti i diritti riservati.</p>
+                <p>Made with <span style="color: var(--purple-300);">♥</span> and caffeine.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
